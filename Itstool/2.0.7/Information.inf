@@ -11,6 +11,8 @@ DESCRIPTION
 WEBSITE
     https://itstool.org/index.html
 DEPENDENCIES
+        @BaseLibraries-Main:Libxml2>=2.10.4
+        @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
         @Xml-Main:Docbook-Xml>=4.5.0
 KERNELDEPENDENCIES
 OPTIONS
