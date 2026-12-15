@@ -1,0 +1,18 @@
+ID
+    Fix-Warning
+AUTHOR
+    Thomas Kuehne <thomas@kuehne.cn>
+DATE
+    2021-12-11
+TITLE
+    fix -Wimplicit-int for ifsense
+DESCRIPTION
+    Changes xmlif/xmlif.l, xmlif/xmlif.l, xmlif/xmlif.l and other files.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b16699d6e592c74ca7400f1a4a0ff6b158eb44cb6e77b73bebab03e10535f44890241bfd53d16382266da4102a42c4db7905481115324a76e667d1b91ec61fe1
+ORDER
+    10
+STRIPLEVEL
+    1

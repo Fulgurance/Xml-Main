@@ -1,0 +1,18 @@
+ID
+    StackFix
+AUTHOR
+    Peter De Wachter <pdewacht@gmail.com>
+DATE
+    2018-01-01
+TITLE
+    use EXSLT "replace" function when available
+DESCRIPTION
+    use EXSLT "replace" function when available
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b4413d5816d72e1804f47b0292ccad20647a15ad90eff8f1333a02caa14a2dc376f426340b84ff1d65e9276b94681382fc8f254bdb072e05b40c4b3b9d36a22e
+ORDER
+    10
+STRIPLEVEL
+    1
