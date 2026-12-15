@@ -18,11 +18,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Links
     description: Enable links support
-    active: false
     dependencies:
         @WebBrowsers-Main:Links>=2.29.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
