@@ -4,8 +4,7 @@ class Target < ISM::Software
         super
 
         configureSource(arguments:      "--prefix=/usr",
-                        path:           buildDirectoryPath,
-                        environment:    {"PYTHON" => "/usr/bin/python3"})
+                        path:           buildDirectoryPath)
     end
     
     def build
