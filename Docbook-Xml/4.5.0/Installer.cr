@@ -3,26 +3,26 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xml-dtd-4.5")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/xml")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/xml")
 
         copyFile(   "#{buildDirectoryPath}docbook.cat",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xml-dtd-4.5/docbook.cat")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5/docbook.cat")
 
         copyFile(   "#{buildDirectoryPath}*.dtd",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xml-dtd-4.5")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5")
 
         copyDirectory(  "#{buildDirectoryPath}ent",
-                        "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xml-dtd-4.5/ent")
+                        "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5/ent")
 
         copyFile(   "#{buildDirectoryPath}*.mod",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xml-dtd-4.5")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5")
     end
 
     def install
         super
 
-        if !File.exists?("#{Ism.settings.rootPath}etc/xml/docbook")
+        if !File.exists?("#{rootPath}etc/xml/docbook")
             runXmlCatalogCommand("--noout --create /etc/xml/docbook")
         end
 
@@ -103,7 +103,7 @@ class Target < ISM::Software
                                         file:///usr/share/xml/docbook/xml-dtd-4.5   \
                                         /etc/xml/docbook")
 
-        if !File.exists?("#{Ism.settings.rootPath}etc/xml/catalog")
+        if !File.exists?("#{rootPath}etc/xml/catalog")
             runXmlCatalogCommand(arguments: "--noout    \
                                             --create   \
                                             /etc/xml/catalog")

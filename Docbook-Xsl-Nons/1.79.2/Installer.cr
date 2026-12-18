@@ -3,9 +3,9 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/xml")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/doc/docbook-xsl-nons-1.79.2")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/xml")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/docbook-xsl-nons-1.79.2")
 
         directories = [ "VERSION", "assembly", "common", "eclipse", "epub", "epub3", "extensions",
                         "fo", "highlighting", "html", "htmlhelp", "images", "javahelp", "lib",
@@ -13,26 +13,26 @@ class Target < ISM::Software
                         "tools", "webhelp", "website", "xhtml", "xhtml-1_1", "xhtml5"]
 
         directories.each do |directory|
-            copyDirectory("#{buildDirectoryPath}#{directory}","#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2")
+            copyDirectory("#{buildDirectoryPath}#{directory}","#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2")
         end
 
         moveFile(   "#{buildDirectoryPath}README",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/doc/docbook-xsl-nons-1.79.2/README.txt")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/docbook-xsl-nons-1.79.2/README.txt")
 
         moveFile(   "#{buildDirectoryPath}RELEASE-NOTES*",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/doc/docbook-xsl-nons-1.79.2")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/docbook-xsl-nons-1.79.2")
 
         moveFile(   "#{buildDirectoryPath}NEWS*",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/doc/docbook-xsl-nons-1.79.2")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/docbook-xsl-nons-1.79.2")
 
         makeLink(   "VERSION",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2/VERSION.xsl",:symbolicLink)
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2/VERSION.xsl",:symbolicLink)
     end
 
     def install
         super
 
-        if !File.exists?("#{Ism.settings.rootPath}etc/xml/catalog")
+        if !File.exists?("#{rootPath}etc/xml/catalog")
             runXmlCatalogCommand(arguments: "--noout    \
                                             --create    \
                                             /etc/xml/catalog")
