@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://docbook.org/xml/
 DEPENDENCIES
-        @BaseLibraries-Main:Libxml2>=2.9.12
-        @Sgml-Main:Sgml-Common>=0.6.3
+    @BaseLibraries-Main:Libxml2>=2.9.12
+    @Sgml-Main:Sgml-Common>=0.6.3

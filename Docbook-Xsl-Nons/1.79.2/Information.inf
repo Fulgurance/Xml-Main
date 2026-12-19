@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/docbook/xslt10-stylesheets
 DEPENDENCIES
-        @BaseLibraries-Main:Libxml2>=2.9.12
+    @BaseLibraries-Main:Libxml2>=2.9.12

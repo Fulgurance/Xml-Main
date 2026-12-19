@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://metacpan.org/dist/XML-Parser
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Perl>=5.40.0
-        @Xml-Main:Expat>=2.5.0
+    @ProgrammingLanguages-Main:Perl>=5.40.0
+    @Xml-Main:Expat>=2.5.0

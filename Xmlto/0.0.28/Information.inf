@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://directory.fsf.org/wiki/Xmlto
 DEPENDENCIES
-        @Xml-Main:Docbook-Xml>=4.5.0
-        @Xml-Main:Docbook-Xsl-Nons>=1.79.2
-        @BaseLibraries-Main:Libxslt>=1.1.34
+    @Xml-Main:Docbook-Xml>=4.5.0
+    @Xml-Main:Docbook-Xsl-Nons>=1.79.2
+    @BaseLibraries-Main:Libxslt>=1.1.34
 OPTIONS
     name: Links
     description: Enable links support
