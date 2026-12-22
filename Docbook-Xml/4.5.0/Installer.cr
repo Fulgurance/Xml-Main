@@ -3,27 +3,27 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/xml")
+        createDirectory(path: "#{stagedPath}usr/share/xml/docbook/xml-dtd-4.5")
+        createDirectory(path: "#{stagedPath}etc/xml")
 
-        copyFile(   "#{buildDirectoryPath}docbook.cat",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5/docbook.cat")
+        copyFile(   path: "#{buildPath}docbook.cat",
+                    targetPath: "#{stagedPath}usr/share/xml/docbook/xml-dtd-4.5/docbook.cat")
 
-        copyFile(   "#{buildDirectoryPath}*.dtd",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5")
+        copyFile(   path: "#{buildPath}*.dtd",
+                    targetPath: "#{stagedPath}usr/share/xml/docbook/xml-dtd-4.5")
 
-        copyDirectory(  "#{buildDirectoryPath}ent",
-                        "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5/ent")
+        copyDirectory(  path: "#{buildPath}ent",
+                        targetPath: "#{stagedPath}usr/share/xml/docbook/xml-dtd-4.5/ent")
 
-        copyFile(   "#{buildDirectoryPath}*.mod",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/xml/docbook/xml-dtd-4.5")
+        copyFile(   path: "#{buildPath}*.mod",
+                    targetPath: "#{stagedPath}usr/share/xml/docbook/xml-dtd-4.5")
     end
 
     def install
         super
 
-        if !File.exists?("#{rootPath}etc/xml/docbook")
-            runXmlCatalogCommand("--noout --create /etc/xml/docbook")
+        if !pathExists?(path: "/etc/xml/docbook", type: :target)
+            runXmlCatalogCommand(arguments: "--noout --create /etc/xml/docbook")
         end
 
         runXmlCatalogCommand(arguments: "--noout                                                \
@@ -103,7 +103,7 @@ class Target < ISM::Software
                                         file:///usr/share/xml/docbook/xml-dtd-4.5   \
                                         /etc/xml/docbook")
 
-        if !File.exists?("#{rootPath}etc/xml/catalog")
+        if !pathExists?(path: "/etc/xml/catalog", type: :target)
             runXmlCatalogCommand(arguments: "--noout    \
                                             --create   \
                                             /etc/xml/catalog")
