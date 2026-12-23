@@ -22,9 +22,7 @@ class Target < ISM::Software
     def install
         super
 
-        if !pathExists?(path: "/etc/xml/docbook", type: :target)
-            runXmlCatalogCommand(arguments: "--noout --create /etc/xml/docbook")
-        end
+        runXmlCatalogCommand(arguments: "--noout --create /etc/xml/docbook")
 
         runXmlCatalogCommand(arguments: "--noout                                                \
                                         --add                                                   \
@@ -103,11 +101,9 @@ class Target < ISM::Software
                                         file:///usr/share/xml/docbook/xml-dtd-4.5   \
                                         /etc/xml/docbook")
 
-        if !pathExists?(path: "/etc/xml/catalog", type: :target)
-            runXmlCatalogCommand(arguments: "--noout    \
-                                            --create   \
-                                            /etc/xml/catalog")
-        end
+        runXmlCatalogCommand(arguments: "--noout    \
+                                        --create   \
+                                        /etc/xml/catalog")
 
         runXmlCatalogCommand(arguments: "--noout                            \
                                         --add                               \

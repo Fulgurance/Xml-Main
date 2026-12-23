@@ -32,11 +32,9 @@ class Target < ISM::Software
     def install
         super
 
-        if !pathExists?(path: "/etc/xml/catalog", type: :target)
-            runXmlCatalogCommand(arguments: "--noout    \
-                                            --create    \
-                                            /etc/xml/catalog")
-        end
+        runXmlCatalogCommand(arguments: "--noout    \
+                                        --create    \
+                                        /etc/xml/catalog")
 
         runXmlCatalogCommand(arguments: "--noout                                            \
                                         --add                                               \
