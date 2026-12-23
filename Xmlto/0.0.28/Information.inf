@@ -17,3 +17,13 @@ OPTIONS
     description: Enable links support
     dependencies:
         @WebBrowsers-Main:Links>=2.29.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure

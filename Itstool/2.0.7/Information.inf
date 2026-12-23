@@ -12,3 +12,13 @@ DEPENDENCIES
     @BaseLibraries-Main:Libxml2>=2.10.4
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
     @Xml-Main:Docbook-Xml>=4.5.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure
