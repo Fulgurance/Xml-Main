@@ -16,7 +16,7 @@ OPTIONS
     name: Links
     description: Enable links support
     dependencies:
-        @WebBrowsers-Main:Links>=2.29.0
+        @WebBrowsers-Main:Links>=2.29
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
