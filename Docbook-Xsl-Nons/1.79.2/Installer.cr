@@ -1,5 +1,5 @@
 class Target < ISM::Software
-    
+
     def prepareInstallation
         super
 
@@ -27,56 +27,6 @@ class Target < ISM::Software
 
         createSymlink(   target: "VERSION",
                     path: "#{stagedPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2/VERSION.xsl",type: :symbolicLink)
-    end
-
-    def install
-        super
-
-        runXmlCatalogCommand(arguments: "--noout    \
-                                        --create    \
-                                        /etc/xml/catalog")
-
-        runXmlCatalogCommand(arguments: "--noout                                            \
-                                        --add                                               \
-                                        rewriteSystem                                       \
-                                        https://cdn.docbook.org/release/xsl-nons/1.79.2     \
-                                        /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2  \
-                                        /etc/xml/catalog")
-
-        runXmlCatalogCommand(arguments: "--noout                                            \
-                                        --add                                               \
-                                        rewriteURI                                          \
-                                        https://cdn.docbook.org/release/xsl-nons/1.79.2     \
-                                        /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2  \
-                                        /etc/xml/catalog")
-
-        runXmlCatalogCommand(arguments: "--noout                                            \
-                                        --add                                               \
-                                        rewriteSystem                                       \
-                                        https://cdn.docbook.org/release/xsl-nons/current    \
-                                        /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2  \
-                                        /etc/xml/catalog")
-
-        runXmlCatalogCommand(arguments: "--noout                                            \
-                                        --add                                               \
-                                        rewriteURI                                          \
-                                        https://cdn.docbook.org/release/xsl-nons/current    \
-                                        /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2  \
-                                        /etc/xml/catalog")
-
-        runXmlCatalogCommand(arguments: "--noout                                            \
-                                        --add                                               \
-                                        rewriteSystem                                       \
-                                        http://docbook.sourceforge.net/release/xsl/current  \
-                                        /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2  \
-                                        /etc/xml/catalog")
-
-        runXmlCatalogCommand(arguments: "--noout                                            \
-                                        --add                                               \
-                                        rewriteURI                                          \
-                                        http://docbook.sourceforge.net/release/xsl/current  \
-                                        /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2  \
-                                        /etc/xml/catalog")
     end
 
 end

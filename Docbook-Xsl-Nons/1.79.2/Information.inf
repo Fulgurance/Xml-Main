@@ -10,3 +10,11 @@ WEBSITE
     https://github.com/docbook/xslt10-stylesheets
 DEPENDENCIES
     @BaseLibraries-Main:Libxml2>=2.9.12
+CATALOGUES
+    Xml | Create | /etc/xml/catalog
+    Xml | Add | rewriteSystem | https://cdn.docbook.org/release/xsl-nons/1.79.2 | /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2 | /etc/xml/catalog
+    Xml | Add | rewriteURI | https://cdn.docbook.org/release/xsl-nons/1.79.2 | /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2 | /etc/xml/catalog
+    Xml | Add | rewriteSystem | https://cdn.docbook.org/release/xsl-nons/current | /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2 | /etc/xml/catalog
+    Xml | Add | rewriteURI | https://cdn.docbook.org/release/xsl-nons/current | /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2 | /etc/xml/catalog
+    Xml | Add | rewriteSystem | http://docbook.sourceforge.net/release/xsl/current | /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2 | /etc/xml/catalog
+    Xml | Add | rewriteURI | http://docbook.sourceforge.net/release/xsl/current | /usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2 | /etc/xml/catalog
