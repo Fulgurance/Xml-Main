@@ -11,6 +11,9 @@ WEBSITE
 DEPENDENCIES
     @BaseLibraries-Main:Libxml2>=2.9.12
     @Sgml-Main:Sgml-Common>=0.6.3
+BUILDDEPENDENCIES
+    @BaseLibraries-Main:Libxml2>=2.9.12
+    @Sgml-Main:Sgml-Common>=0.6.3
 CATALOGUES
     Xml | Create | /etc/xml/docbook
     Xml | Add | public | -//OASIS//DTD DocBook XML V4.5//EN | http://www.oasis-open.org/docbook/xml/4.5/docbookx.dtd | /etc/xml/docbook
