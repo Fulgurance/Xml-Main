@@ -10,21 +10,14 @@ WEBSITE
     https://directory.fsf.org/wiki/Xmlto
 DEPENDENCIES
     @Xml-Main:Docbook-Xml>=4.5.0
-
     @Xml-Main:Docbook-Xsl-Nons>=1.79.2
-
     @BaseLibraries-Main:Libxslt>=1.1.34
 BUILDDEPENDENCIES
     @Xml-Main:Docbook-Xml>=4.5.0
-
     @Xml-Main:Docbook-Xsl-Nons>=1.79.2
-
     @BaseLibraries-Main:Libxslt>=1.1.34
-
     @Shells-Main:Bash
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Links

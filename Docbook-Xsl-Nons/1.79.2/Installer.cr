@@ -13,16 +13,16 @@ class Target < ISM::Software
                         "tools", "webhelp", "website", "xhtml", "xhtml-1_1", "xhtml5"]
 
         directories.each do |directory|
-            copyDirectory(path: "#{buildPath}#{directory}",targetPath: "#{stagedPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2")
+            copyDirectory(path: "#{inSourceBuildPath}#{directory}",targetPath: "#{stagedPath}usr/share/xml/docbook/xsl-stylesheets-nons-1.79.2")
         end
 
-        moveFile(   path: "#{buildPath}README",
+        moveFile(   path: "#{inSourceBuildPath}/README",
                     newPath: "#{stagedPath}usr/share/doc/docbook-xsl-nons-1.79.2/README.txt")
 
-        moveFile(   path: "#{buildPath}RELEASE-NOTES*",
+        moveFile(   path: "#{inSourceBuildPath}/RELEASE-NOTES*",
                     newPath: "#{stagedPath}usr/share/doc/docbook-xsl-nons-1.79.2")
 
-        moveFile(   path: "#{buildPath}NEWS*",
+        moveFile(   path: "#{inSourceBuildPath}/NEWS*",
                     newPath: "#{stagedPath}usr/share/doc/docbook-xsl-nons-1.79.2")
 
         createSymlink(   target: "VERSION",

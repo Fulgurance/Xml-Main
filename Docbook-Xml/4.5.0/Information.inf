@@ -10,11 +10,9 @@ WEBSITE
     https://docbook.org/xml/
 DEPENDENCIES
     @BaseLibraries-Main:Libxml2>=2.9.12
-
     @Sgml-Main:Sgml-Common>=0.6.3
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Libxml2>=2.9.12
-
     @Sgml-Main:Sgml-Common>=0.6.3
 CATALOGUES
     Xml | Create | /etc/xml/docbook
